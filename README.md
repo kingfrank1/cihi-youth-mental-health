@@ -6,7 +6,7 @@
 
 \*\*Data source:\*\* Canadian Institute for Health Information (CIHI) — Care for Children and Youth with Mental Disorders, 2018–2024  
 
-\*\*Author:\*\* Frank | MSc candidate | Pharmacy + Data Science  
+\*\*Author:\*\* **Author:** Frank | MSc Data Science | Pharmacist 
 
 \*\*Tools:\*\* Python, pandas, SQLite, scikit-learn, matplotlib, Jupyter
 
